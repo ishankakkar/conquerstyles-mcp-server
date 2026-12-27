@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.conquerstyles/mcp",
   "title": "ConquerStyles",
-  "description": "Finished website sections, kits and templates your AI restyles to one consistent style.",
-  "version": "1.6.1",
+  "description": "One consistent style for AI: UI components, templates, analytics, uptime, forms, app releases.",
+  "version": "1.6.2",
   "websiteUrl": "https://conquerstyles.com/docs/connect-mcp/",
   "icons": [
     {

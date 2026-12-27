@@ -2,16 +2,26 @@
 
 [![MCP Badge](https://lobehub.com/badge/mcp/conquerstyles)](https://lobehub.com/mcp/conquerstyles)
 
-**One consistent style and design system across everything you and your AI make.**
+One consistent style across everything your AI makes. All in one subscription.
 
-ConquerStyles is a hosted remote MCP server. Connect it to Claude, ChatGPT, Cursor, Codex, VS Code, Windsurf, Gemini CLI or any MCP client, and your AI can:
+ConquerStyles gives your AI everything to design, build, launch and run. A unique design crawler turns any website, codebase or document into your design system. More than 2,800 UI components, animations, motion effects, 3D scenes, UI kits and website templates are built to follow it: hero sections, carousels, cards, buttons, menus, forms, pricing tables, testimonials, galleries, data and charts, dashboards, infographics, text effects, scroll effects, micro-interactions, backgrounds, loaders and AI chat, with new designs added every week. Your presentations, documents, emails, social posts and launch videos share the same consistent style. After that, launch audits, website analytics, A/B testing, hosted forms, a built-in CMS, uptime monitoring, status pages and app releases take over, all from inside Claude, ChatGPT, Cursor and other AI tools.
 
-- **find** finished, premium web pieces, signature heroes and complete site and app kits;
-- **get** their exact files (HTML, CSS, JS, and React, Vue 3 and Svelte 5 components where the catalog has them);
-- **restyle** any of them to one saved style, so every page, app screen, share image and export looks like one product;
-- check its own work against a rules checklist, measure the site and keep improving it.
+No generic AI slop, no messy UI, no juggling multiple services and subscriptions.
 
-You reach ConquerStyles only through the hosted server. Nothing is installed and no code or data ships to you beyond what your AI asks for. **You need a ConquerStyles account; a free one is enough to start.** What each plan holds and costs is on the pricing page of the ConquerStyles website.
+ConquerStyles is a hosted remote MCP server: connect it to Claude, Claude Code, ChatGPT, Codex, Cursor, Google Antigravity, VS Code, Windsurf, Gemini CLI or any MCP client.
+
+- **Design and style extractor:** a unique design crawler that extracts colours, fonts, type sizes, spacing, corners and motion from websites, codebases, GitHub repos, PowerPoint (PPT), Word documents, PDFs, brand books and screenshots. The result is a design system you can export as design tokens, Tailwind, shadcn/ui or Figma variables, and a design system generator makes one from scratch.
+- **Design and style extractor:** a unique design crawler that extracts colours, fonts, type sizes, spacing, corners and motion from websites, codebases, GitHub repos, PowerPoint (PPT), Word documents, PDFs, brand books and screenshots. The result is a design system you can export as design tokens, Tailwind, shadcn/ui or Figma variables, and a design system generator makes one from scratch.
+- **Design and build:** more than 2,800 UI components, animations, motion effects, 3D scenes, UI kits and website templates (more than 90 UI kits and website templates), with new designs every week: website components (hero sections, animated buttons, carousels, cards, menus, pricing tables, testimonials, forms, galleries, icons, tables, charts, infographics, colour palettes, AI chat), dashboards and admin screens, app screens, animations (scroll effects, micro-interactions, hover effects, 3D effects, particles, shaders, cinematic motion, page transitions, text effects such as a typing effect, loaders), website templates, landing pages and UI kits, as code for React, Vue, Svelte, Angular, Tailwind CSS, HTML and CSS; a design system of colours, fonts and design tokens from your website.
+- **The everyday names:** animated button, typing effect, text animation, scroll effect, micro-interactions, parallax, hover effect, 3D card, glass effect, gradient background, image carousel, marquee, loading spinner, skeleton loader, custom cursor, mega menu, pop-up, cookie banner, login form, checkout page, pricing table, chatbot UI, countdown timer, before and after slider, photo gallery, dashboard, charts, infographics, timeline.
+- **For any business or industry:** software and SaaS, online shops, real estate, restaurants, hotels, travel, fashion, beauty, health, fitness, finance, law firms, education, events, music, agencies, portfolios and nonprofits.
+- **Create in one consistent style:** PowerPoint presentations, pitch decks, PDF documents, reports, proposals, invoices, brand guides, email newsletters, social media posts, ads, charts, infographics, launch videos and app store screenshots, made by your AI.
+- **Launch:** launch audit (design, SEO, security and domain checks), WordPress and Shopify themes, website templates with a built-in CMS.
+- **Grow:** website analytics (section-by-section reports, funnels, revenue by channel), A/B testing, hosted forms (contact, customer support, feedback, waitlist, newsletter).
+- **Run:** uptime monitoring, alerts, status pages, domain and SSL expiry; app releases for desktop and mobile with auto-updates, licence keys, feature flags, beta testers and crash reports.
+- **26 skills by their job:** build a landing page or website, make a pitch deck or PowerPoint, PDFs, emails and newsletters, a brand kit and brand guide, rebrand a website, social media posts, carousels and ads, charts and infographics, a WordPress theme, a Shopify theme, a mobile app theme, edit website content, add forms, analytics and A/B tests, run a launch check, watch uptime, release an app.
+
+For developers, designers, founders, freelancers and agencies. **You need a ConquerStyles account; a free plan is enough to start.** Nothing is installed and no code or data ships to you beyond what your AI asks for.
 
 ```
 https://mcp.conquerstyles.com/mcp
@@ -57,8 +67,8 @@ For some clients there is a package that brings this connection together with sk
 
 | Area | What your AI can do |
 |---|---|
-| **Catalog** | Search 2,000+ finished pieces (heroes, sections, components, backgrounds, motion, charts), signature heroes, multi-page templates, **site kits** for whole sites and **flow kits** for app screens, emails, legal pages and launch media. Every entry has a public preview page on conquerstyles.com. |
-| **Styles** | Save a style from your own site's or app's code, or from a look you show your AI; make a brand from nothing (palette, type pairing, wordmark, icon); save, version, rename and organise styles, per client if you work for several. |
+| **Catalog** | Search website components (heroes, sections, backgrounds, motion, charts), signature heroes, multi-page templates, **site kits** for whole sites and **flow kits** for app screens, emails, legal pages and launch media. Every entry has a public preview page on conquerstyles.com. |
+| **Styles** | Extract a style (colours, fonts, design tokens) from your website's or app's code, or from a look you show your AI; make a brand from nothing (palette, type pairing, wordmark, icon); save, version, rename and organise styles, per client if you work for several. |
 | **Restyle** | Put any style on any piece or kit. Only colour and type values change; structure, scripts and motion stay exactly as made. Open-licence font files ship with the package. |
 | **Build** | Collect pieces into collections and get a full build plan: base kit, pages, sections in order, the restyled code of each pick, swap options, gaps and the rules checklist, for HTML, React, Vue, Svelte or WordPress. |
 | **Backend recipes** | Supabase recipes for auth, waitlists, contact and newsletter, billing and dashboard data: migrations, row-level security, seed data, tests, a typed client and billing handlers for Stripe, Paddle, Polar and others. |
@@ -214,9 +224,10 @@ Tools your account cannot use are left out of your AI's list. A tool can be swit
 |---|---|
 | `style_from_code` | Save a style from the code of a site or app you have: stylesheets, a Tailwind config or a component library's theme. Says which name each value was read from. |
 | `style_from_file` | Save a style from a brand book, brochure or deck (PDF, DOCX, PPTX), an HTML export, or one to three pictures. Can be switched off for a time. |
-| `style_from_site` | Save a style from a finished reading of a site's design. Not open yet: no reading of a site can be started today. |
-| `crawl_status` | Status of a site reading. Not open yet. |
-| `crawl_result` | Read a finished site reading. Not open yet. |
+| `crawl_design` | Read a public website in a browser and measure its design: colours, fonts, type sizes, spacing, corners and motion. Starts the reading and returns an id. |
+| `style_from_site` | Save a style from a finished reading of a site's design. |
+| `crawl_status` | Status of a site reading, by its id. |
+| `crawl_result` | Read a finished site reading and its recorded design summary. |
 | `reference` | Measure pictures or a PDF as a style reference. |
 | `reference_judged` | Save the choices made on such a reference as a style. |
 | `get_definitions` | The definitions of the choices of a reference. |
@@ -295,16 +306,22 @@ Tools your account cannot use are left out of your AI's list. A tool can be swit
 | Tool | What it does |
 |---|---|
 | `ship_apps` | List your apps with their update feeds, or read one. |
-| `ship_app_create`, `ship_app_update` | Add an app; change its minimum version, kill switch, trials and download page in your style. |
+| `ship_app_create` | Add an app. |
+| `ship_app_update` | Change an app's minimum version, kill switch, trials and download page in your style. |
 | `ship_release` | Read a release, the release notes and the package-manager files. |
-| `ship_release_publish`, `ship_release_update` | Publish a release; steer it: staged rollout, pause, yank, notes. |
+| `ship_release_publish` | Publish a release. |
+| `ship_release_update` | Steer a release: staged rollout, pause, yank, notes. |
 | `ship_licences` | Read an app's offline-checked licence keys. |
-| `ship_licence_issue`, `ship_licence_update`, `ship_licence_admins_update` | Issue a key; change, revoke or restore one; add or remove who manages a team licence. |
+| `ship_licence_issue` | Issue a licence key. |
+| `ship_licence_update` | Change, revoke or restore a key. |
+| `ship_licence_admins_update` | Add or remove who manages a team licence. |
 | `ship_payments_set` | Connect the payment provider, so that purchases issue licences. |
 | `ship_flags` | Read feature flags and remote config. |
-| `ship_flag_set`, `ship_flag_delete` | Set or delete one. |
+| `ship_flag_set` | Set a feature flag or remote config value. |
+| `ship_flag_delete` | Delete one. |
 | `ship_testers` | List beta testers. |
-| `ship_tester_invite`, `ship_tester_revoke` | Invite testers; end one's access. |
+| `ship_tester_invite` | Invite a beta tester. |
+| `ship_tester_revoke` | End a tester's access. |
 | `ship_health` | Crash groups, launches, downloads and adoption from opt-in reports. |
 
 ### Account and help
@@ -327,7 +344,7 @@ Full inputs for every tool: https://conquerstyles.com/docs/mcp-tools/
 ## How to use it
 
 1. **See where you stand.** `account_status` says what your account has and what is left.
-2. **Set the style once.** Read it from your own code (`style_from_code`) or make one (`make_brand`). For a site or a picture you can only look at, your AI writes down its colours, faces and corner radius as a short stylesheet and sends that. If the look is not yours, say `is_own_brand: false`: it is then followed without copying brand assets or exact fonts.
+2. **Set the style once.** Read it from your website's code (`style_from_code`) or make one (`make_brand`). For a site or a picture you can only look at, your AI writes down its colours, faces and corner radius as a short stylesheet and sends that. If the look is not yours, say `is_own_brand: false`: it is then followed without copying brand assets or exact fonts.
 3. **Start from a kit, not a blank page.** `find` with your `style_id` puts the closest kits first. `get` returns the files as made, `restyle` the ones your style changes.
 4. **Fill slots, keep structure.** Replace the copy and images marked as slots with real content. Keep the structure, scripts and motion; change look only through the style's tokens.
 5. **Use one style everywhere.** Pass the same `style_id` (or `client`) to `restyle` and `start_ab_test`, and as `id` to `export_style`. Share images, icons and films are drawn by your AI from the values in `get_style`.
@@ -451,7 +468,7 @@ For Electron, Tauri, Expo and React Native, Capacitor, Flutter desktop and nativ
 ## FAQ
 
 **What is ConquerStyles?**
-A hosted MCP server that gives your AI a catalog of finished design pieces and kits, one saved style to put on all of them, and the checks and analytics to ship and improve what it builds.
+A hosted MCP server: website components, templates and UI kits, a design system to put on all of them, and the launch audit, analytics, A/B testing, hosted forms, uptime monitoring and app releases to run what your AI builds.
 
 **Is it "my brand's" design system?**
 It is one consistent style across everything you and your AI make. You may have no brand yet (use `make_brand`), work with a client's style, or keep many styles for many clients. The same style then flows into sites, app screens, share images, exports and decks.
@@ -482,6 +499,34 @@ There is a free plan, and paid plans for more: see the pricing page of the Conqu
 
 **What's new?**
 New pieces and kits arrive in weekly drops. Ask your AI to run `whats_new`, or see https://conquerstyles.com/drops/.
+
+---
+
+## Questions and answers
+
+**How do I connect ConquerStyles to Claude?** Add ConquerStyles from Claude's connector directory, or add the MCP server address https://mcp.conquerstyles.com/mcp as a custom connector, and sign in once. Claude Code can install the ConquerStyles plugin with its skills.
+
+**How do I connect ConquerStyles to ChatGPT?** Add the MCP server address https://mcp.conquerstyles.com/mcp in ChatGPT's plugins and sign in once. A plugin for ChatGPT and Codex is coming to OpenAI's directory.
+
+**How do I connect ConquerStyles to Cursor, VS Code, Google Antigravity or Gemini CLI?** Add the MCP server address, or install the ConquerStyles extension for VS Code, the plugin for Google Antigravity or the extension for Gemini CLI, and sign in once.
+
+**What can Claude, ChatGPT or Cursor do with ConquerStyles?** They can find website components and templates and show previews, write the code in your style for React, Vue, Svelte, Tailwind CSS or HTML, extract a style from your website, make presentations, PDF documents, emails and social media graphics, run a launch audit, read your website analytics, create hosted forms, watch uptime and release desktop and mobile apps.
+
+**How do I extract the design system of a website?** Give your AI the website's address. The ConquerStyles design crawler reads the design in detail: colours, fonts, type sizes, spacing, corners and motion. The result is saved as a design system that Claude, ChatGPT or Cursor can use, and that you can export as design tokens, Tailwind, shadcn/ui or Figma variables.
+
+**Which skills does the ConquerStyles plugin add to Claude and ChatGPT?** It adds 26 skills. They build landing pages and websites, pitch decks, PDFs, emails, brand kits, brand guides, social media posts, ads, charts, WordPress and Shopify themes and mobile app themes, and they run launch checks, forms, analytics, A/B tests, uptime monitoring and app releases.
+
+**Which industries does ConquerStyles have website designs for?** For any business: software and SaaS, online shops, real estate, restaurants, hotels, travel, fashion, beauty, health, fitness, finance, law firms, education, events, music, agencies, portfolios and nonprofits. Your AI puts each design into your colours, fonts and words.
+
+**Can AI make animated buttons, scroll effects and 3D effects for my website?** Yes. ConquerStyles gives Claude, ChatGPT, Cursor and other AI tools ready animated buttons, scroll animations, hover effects, 3D effects and page transitions as code for React, Vue, Svelte, Tailwind CSS and HTML.
+
+**What is an MCP server for design?** It is a connection that gives an AI tool design knowledge and tools it does not have by itself. ConquerStyles is an MCP server with website components, templates, UI kits and design systems, so an AI tool builds from real designs in one consistent style.
+
+**How do I stop AI from making every website look the same?** Give the AI a design system and real components. With ConquerStyles your AI uses your saved colours and fonts and professionally designed components instead of inventing a generic look.
+
+**Can AI build a landing page in my own style?** Yes. ConquerStyles extracts the style from your website's code or a screenshot, and your AI builds the landing page with components and templates in those colours and fonts.
+
+**Why choose it over other component libraries?** Component libraries stop at the code, and analytics, forms, uptime and release tools are separate products. Here your AI builds with components and templates, launches, measures and monitors inside the tool you already use. One subscription in place of several, with a free plan.
 
 ---
 
