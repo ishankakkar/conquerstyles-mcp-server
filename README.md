@@ -1,6 +1,8 @@
 # ConquerStyles MCP server
 
 [![MCP Badge](https://lobehub.com/badge/mcp/conquerstyles)](https://lobehub.com/mcp/conquerstyles)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ishankakkar-conquerstyles-mcp-server-e6f83d6c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ishankakkar-conquerstyles-mcp-server-e6f83d6c)
+
 
 One consistent style across everything your AI makes. All in one subscription.
 
