@@ -1,5 +1,7 @@
 # ConquerStyles MCP server
 
+[![MCP Badge](https://lobehub.com/badge/mcp/conquerstyles)](https://lobehub.com/mcp/conquerstyles)
+
 **One consistent style and design system across everything you and your AI make.**
 
 ConquerStyles is a hosted remote MCP server. Connect it to Claude, ChatGPT, Cursor, Codex, VS Code, Windsurf, Gemini CLI or any MCP client, and your AI can:
