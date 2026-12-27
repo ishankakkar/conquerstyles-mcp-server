@@ -260,14 +260,19 @@ Tools your account cannot use are left out of your AI's list. A tool can be swit
 
 | Tool | What it does |
 |---|---|
-| `analytics_sites` | List or add your sites; returns the tag and where it goes, and checks that visits arrive. |
+| `analytics_sites` | List your sites, each with its tag. |
+| `analytics_add_site` | Add a site; returns the tag and where it goes. |
+| `analytics_check_install` | See whether the tag is on the live site and visits arrive. |
+| `analytics_note` | Mark a change on a site's timeline. |
 | `analytics_report` | One site's report: traffic, sources, sections, funnels, scroll and click maps, vitals, revenue and more. |
 | `analytics_insights` | A short ranked list of what to fix. |
 | `propose_swap` | Catalog pieces to try in place of a weak section. |
 | `start_ab_test` | Test a section against another piece, or two values such as headlines. Cookie-free split. |
 | `ab_test_status` | Read your tests, each with a plain verdict. |
 | `conclude_ab_test` | End a test and get the winner's files or value. |
-| `forms` | Hosted forms for static sites: the endpoint and a ready HTML form. A spam-protection key is entered in the app, never in a chat. |
+| `forms` | List your hosted forms for static sites, or read one: the endpoint and a ready HTML form. |
+| `forms_create` | Make one. A spam-protection key is entered in the app, never in a chat. |
+| `forms_update` | Change one's settings. |
 | `form_submissions` | Read or export what a form received. |
 
 ### Uptime (group Uptime)
@@ -281,18 +286,25 @@ Tools your account cannot use are left out of your AI's list. A tool can be swit
 | `uptime_run_check` | Run one now. |
 | `uptime_settings` | Read the alert settings. |
 | `uptime_alerts` | Set where alerts go. |
-| `uptime_status_page` | Read or publish the status page. |
+| `uptime_status_page` | Read the status page's settings. |
+| `uptime_status_page_set` | Publish, change or take down the status page. |
 | `domain_expiry` | When the domain and the certificate run out. |
 
 ### Ship Kit (group Ship)
 
 | Tool | What it does |
 |---|---|
-| `ship_apps` | Your apps: update feeds, minimum version, kill switch, trials, download page in your style. |
-| `ship_release` | Publish a release and steer it: staged rollout, pause, yank, notes, package-manager files. |
-| `ship_licences` | Offline-checked licence keys: issue, revoke, trials, team licences, payment webhooks. |
-| `ship_flags` | Feature flags and remote config. |
-| `ship_testers` | Invite and manage beta testers. |
+| `ship_apps` | List your apps with their update feeds, or read one. |
+| `ship_app_create`, `ship_app_update` | Add an app; change its minimum version, kill switch, trials and download page in your style. |
+| `ship_release` | Read a release, the release notes and the package-manager files. |
+| `ship_release_publish`, `ship_release_update` | Publish a release; steer it: staged rollout, pause, yank, notes. |
+| `ship_licences` | Read an app's offline-checked licence keys. |
+| `ship_licence_issue`, `ship_licence_update`, `ship_licence_admins_update` | Issue a key; change, revoke or restore one; add or remove who manages a team licence. |
+| `ship_payments_set` | Connect the payment provider, so that purchases issue licences. |
+| `ship_flags` | Read feature flags and remote config. |
+| `ship_flag_set`, `ship_flag_delete` | Set or delete one. |
+| `ship_testers` | List beta testers. |
+| `ship_tester_invite`, `ship_tester_revoke` | Invite testers; end one's access. |
 | `ship_health` | Crash groups, launches, downloads and adoption from opt-in reports. |
 
 ### Account and help
@@ -320,7 +332,7 @@ Full inputs for every tool: https://conquerstyles.com/docs/mcp-tools/
 4. **Fill slots, keep structure.** Replace the copy and images marked as slots with real content. Keep the structure, scripts and motion; change look only through the style's tokens.
 5. **Use one style everywhere.** Pass the same `style_id` (or `client`) to `restyle` and `start_ab_test`, and as `id` to `export_style`. Share images, icons and films are drawn by your AI from the values in `get_style`.
 6. **Check, fix, recheck.** Run `check_page` on what you built, and `check_changes` with your `style_id` on what you changed, with the old page as the baseline.
-7. **Measure and improve.** Add analytics with `analytics_sites`, read `analytics_insights`, and swap weak sections with `propose_swap` → `start_ab_test` → `conclude_ab_test`.
+7. **Measure and improve.** Add analytics with `analytics_add_site`, read `analytics_insights`, and swap weak sections with `propose_swap` → `start_ab_test` → `conclude_ab_test`.
 8. **Ask before spending.** If a reply asks for a yes (`needs_confirm`), tell the user the cost and what is left, and send `confirm: true` only after they agree. A refusal is final for that call: finish with what is free or already yours and say what was left out.
 
 Tips for your AI:
